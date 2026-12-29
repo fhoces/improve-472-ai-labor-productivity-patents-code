@@ -1,0 +1,5 @@
+numpy==1.26.4
+pandas==2.2.3
+pydynpd==0.2.2
+pypdf==7.4.2
+scipy==1.13.1

@@ -1,0 +1,18 @@
+passed	T0 keywords read from the PDF (Table 5: 15 rows of 3 and 2 rows of 2)	49	49
+passed	T0b keywords joined equal the plain text of the table	Artificial intelligence Face recognition...	Artificial intelligence Face recognition...
+passed	T1 AI family counts per firm-year equal the truth (rows that differ)	0	0
+passed	T1 non-AI family counts per firm-year equal the truth (rows that differ)	0	0
+passed	T2 firms in the panel are the AI firms of the truth with kept financials	976	976
+passed	T3 kept firm-years equal the trimming written again	15910	15910
+passed	T4 p, dl, dc, ai written again: largest gap and blanks that differ	[0.0, 0, 0.0, 0, 0.0, 0, 0.0, 0]	< 1e-9 and 0
+passed	T5 our GMM against pydynpd, lags (2, 2), dummies none (both equations): largest gap in coefficients, SE	8.8e-13, 6.5e-14	< 1e-6
+passed	T5 our GMM against pydynpd, lags (2, 3), dummies none (both equations): largest gap in coefficients, SE	5.1e-13, 8.4e-14	< 1e-6
+passed	T5 our GMM against pydynpd, lags (2, 3), dummies ['nace2', 'country_iso'] (both equations): largest gap in coefficients, SE	1.2e-12, 1.2e-13	< 1e-6
+passed	T5 our GMM against pydynpd, lags (2, 3), dummies ['year'] (both equations): largest gap in coefficients, SE	1.0e-12, 1.1e-13	< 1e-6
+passed	T6 p_l1: estimate (SE) against the planted value on 6000 clean made-up firms, |z| < 4	0.4809 (0.0073), z=-2.63	0.5
+passed	T6 ai: estimate (SE) against the planted value on 6000 clean made-up firms, |z| < 4	0.0309 (0.0143), z=0.06	0.03
+passed	T6 nonai: estimate (SE) against the planted value on 6000 clean made-up firms, |z| < 4	0.0230 (0.0064), z=0.47	0.02
+passed	T6 dl: estimate (SE) against the planted value on 6000 clean made-up firms, |z| < 4	-0.4504 (0.0110), z=1.79	-0.47
+passed	T6 dc: estimate (SE) against the planted value on 6000 clean made-up firms, |z| < 4	0.0984 (0.0103), z=0.81	0.09
+passed	T6 size: estimate (SE) against the planted value on 6000 clean made-up firms, |z| < 4	0.0020 (0.0058), z=0.35	0.0
+17 of 17 checks passed. Made-up data: no number of the paper.

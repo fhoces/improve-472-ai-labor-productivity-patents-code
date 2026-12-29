@@ -1,0 +1,12 @@
+{
+ "obs": 12799,
+ "firms": 974,
+ "instruments": 40,
+ "hansen": 16.69521877989919,
+ "hansen_df": 6,
+ "diff_rows": 10910,
+ "firm_years_before_trim": 16289,
+ "firm_years_after_trim": 15910,
+ "ai_firms": 978,
+ "keywords": 49
+}

@@ -1,0 +1,9 @@
+__pycache__/
+*.pdf
+*.zip
+.venv/
+improved/fake/
+improved/fakebig/
+improved/out/panel.csv
+improved/inputs/*
+!improved/inputs/SOURCES.tsv

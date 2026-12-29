@@ -1,0 +1,23 @@
+switch	option chosen	other options in the code	place in the paper	why
+kw_fields	title and abstract	title only	Section 4.1; Appendix 1	"retrieved in either the patent's title or abstract"
+kw_match	case-insensitive substring, hyphens and slashes read as spaces, no stemming	-	Appendix 1, Table 5	the printed list holds stems ("Machine learn"); the matching rules of the JRC tool TIM are not printed
+kw_list	Table 5 as printed (49 entries, read from the PDF), spelling kept ("Supervized learning")	-	Table 5	no other list is given
+kw_language	English records only	any language (empty)	Appendix 1	TIM keeps families with at least one English member
+count_unit	DOCDB patent family; AI if any member matches	per application (appln_id)	Section 4.1, footnote 1	families avoid double counting
+count_year	earliest filing year of the family	appln_filing_year	Table 6	"yearly patent applications"; the year is not defined
+count_share	whole count to each linked firm	-	not stated	fractional counting is not mentioned
+link_keys	application authority and number	any column list	Section 4.1; Appendix 1	the application number links PATSTAT to ORBIS
+log_counts	ln(1 + count)	ln with zero kept at 0	Table 6; Table 1	most firm-years have zero AI applications and N keeps them
+years	2000 to 2016; firms with at least one AI family in these years	any range	Section 4.2	"5257 firms active in AI patenting for the years 2000-2016"
+turnover / employees / fixed_capital	ORBIS operating revenue (turnover), number of employees, fixed assets	any column names	Appendix 1; Table 6	"turnover, employment, fixed capital"
+deflator	none	-	not stated	no deflation or currency conversion is described; dummies absorb common price levels
+trim	drop firm-years in the top 1% of turnover, employees or fixed capital, pooled	none	Section 4.2	the paper drops the top 1 percent of all accounting variables; whether pooled or by year is not said
+non-positive values	missing	-	not stated	logs
+diff_lags	levels at t-2 only, collapsed	any range	Section 3	"twice-lagged values"; the final lag limits are not printed
+level_lag	differences at t-2, collapsed	t-1 (the xtabond2 convention)	Section 3	"twice-lagged differences"
+dummies	NACE 2-digit, country, year	any list	Section 3; Table 3	"sector, country and year dummies"
+dummies_eq	level equation only	both equations	Section 3	the paper names the dummies for the level equations only
+one-step weight	xtabond2 h(3)	-	Section 5, footnote 3 (one-step)	the usual choice of xtabond2 for system GMM
+se	one-step robust, clustered by firm	-	Table 3 note says "standard errors" only	the usual choice with one-step system GMM
+constant	in the level equation	none	not stated	usual
+panel gaps	growth rates and lags need the year just before; no filling	-	not stated	-

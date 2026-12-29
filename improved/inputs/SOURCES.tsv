@@ -1,0 +1,5 @@
+file	public address	date	sha256
+paper.pdf (the article, open access, CC BY 4.0; read only for the keyword list of Table 5)	https://link.springer.com/content/pdf/10.1007/s40821-020-00172-8.pdf	saved by the census project 2026-12-01; used 2026-12-28	6ccb842bb42fee4a69ccac35c70958bde909ddc397704a4626d9540697322735
+PATSTAT extract (tls201_appln, tls202_appln_title, tls203_appln_abstr), Spring 2018 edition	European Patent Office, licence required (https://www.epo.org/searching-for-patents/business/patstat.html)	not obtained	-
+ORBIS patent link, ORBIS companies (firms, financials)	Bureau van Dijk (Moody's), subscription required	not obtained	-
+made-up files (test/make_fake.py, seeds 472 and 7)	made here, never data of the paper	2026-12-28	regenerated on each run
