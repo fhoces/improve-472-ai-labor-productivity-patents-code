@@ -5,8 +5,8 @@
 | Study | The impact of artificial intelligence on labor productivity |
 | Authors | Giacomo Damioli, Vincent Van Roy and Daniel Vertesy, 2021 |
 | Version used | Eurasian Business Review 11:1-25 (2021), open access, https://link.springer.com/article/10.1007/s40821-020-00172-8 |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 4 of 7: code written from the paper, from patent and firm records to Table 3, tested on made-up files; mark "our code, never run on the authors' data" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 3 of 6: code written from the paper, from patent and firm records to Table 3, tested on made-up files; mark "our code, never run on the authors' data" |
 | Date | 28 December 2026 |
 | Done by | Claude Opus 5.5, under the census project's improvement protocol |
 | Cost | 5.66 dollars at API list prices: 3.12 for the searches, the code and its checks and 2.54 for the second check and this repository |
